@@ -1,0 +1,12 @@
+# Keep build inputs and local machine files out of the public challenge repository.
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+.env
+.env.*
+*password*.txt
+*payload*.txt
+organizer/
